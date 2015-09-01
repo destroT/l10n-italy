@@ -1,20 +1,21 @@
 # Translation of Odoo Server.
 # This file contains the translation of the following modules:
-# 	* l10n_it_fiscalcode
-#
+# * l10n_it_fiscalcode
+# 
+# Translators:
 msgid ""
 msgstr ""
-"Project-Id-Version: Odoo Server 8.0\n"
+"Project-Id-Version: l10n-italy (8.0)\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2014-10-17 10:36+0000\n"
-"PO-Revision-Date: 2014-10-17 12:41+0100\n"
-"Last-Translator: Franco Alberganti <info@streamlake.com>\n"
-"Language-Team: \n"
+"POT-Creation-Date: 2015-09-08 12:53+0000\n"
+"PO-Revision-Date: 2015-05-27 19:59+0000\n"
+"Last-Translator: Maxime Chambreuil <maxime.chambreuil@gmail.com>\n"
+"Language-Team: Italian (http://www.transifex.com/oca/OCA-l10n-italy-8-0/language/it/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Poedit 1.5.4\n"
-"Language: it_IT\n"
+"Content-Transfer-Encoding: \n"
+"Language: it\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 #. module: l10n_it_fiscalcode
 #: field:res.city.it.code,cadastre_code:0
@@ -73,22 +74,12 @@ msgid "Date of birth"
 msgstr "Data di nascita"
 
 #. module: l10n_it_fiscalcode
-#: code:addons/l10n_it_fiscalcode/wizard/compute_fc.py:216
-#: code:addons/l10n_it_fiscalcode/wizard/compute_fc.py:220
-#: code:addons/l10n_it_fiscalcode/wizard/compute_fc.py:231
+#: code:addons/l10n_it_fiscalcode/wizard/compute_fc.py:159
+#: code:addons/l10n_it_fiscalcode/wizard/compute_fc.py:163
+#: code:addons/l10n_it_fiscalcode/wizard/compute_fc.py:168
 #, python-format
 msgid "Error"
 msgstr "Errore"
-
-#. module: l10n_it_fiscalcode
-#: code:addons/l10n_it_fiscalcode/wizard/compute_fc.py:232
-#, python-format
-msgid ""
-"Existing fiscal code %s is different from the computed one (%s). If you want "
-"to use the computed one, remove the existing one"
-msgstr ""
-"Il codice fiscale esistente %s è diverso da quello calcolato (%s). Se si "
-"vuole usare quello calcolato, rimuovere quello esistente."
 
 #. module: l10n_it_fiscalcode
 #: selection:wizard.compute.fc,sex:0
@@ -115,9 +106,7 @@ msgstr "ID"
 #. module: l10n_it_fiscalcode
 #: help:res.partner,individual:0
 msgid "If checked the C.F. is referred to a Individual Person"
-msgstr ""
-"Se selezionato il Cofice Fiscale farà riferimento a quello di una Persona "
-"Fisica"
+msgstr "Se selezionato il Cofice Fiscale farà riferimento a quello di una Persona Fisica"
 
 #. module: l10n_it_fiscalcode
 #: field:res.partner,individual:0
@@ -167,7 +156,7 @@ msgid "National code"
 msgstr "Codice nazionale"
 
 #. module: l10n_it_fiscalcode
-#: code:addons/l10n_it_fiscalcode/wizard/compute_fc.py:220
+#: code:addons/l10n_it_fiscalcode/wizard/compute_fc.py:163
 #, python-format
 msgid "National code is missing"
 msgstr "Codice nazionale mancante"
@@ -211,11 +200,6 @@ msgstr "Cognome"
 #: constraint:res.partner:0
 msgid "The fiscal code doesn't seem to be correct."
 msgstr "Il Codice Fiscale non sembra corretto per una Persona Fisica."
-
-#. module: l10n_it_fiscalcode
-#: sql_constraint:res.partner:0
-msgid "The fiscal code must be unique per company !"
-msgstr "Il codice fiscale deve essere unico!"
 
 #. module: l10n_it_fiscalcode
 #: field:res.city.it.code,var_date:0
